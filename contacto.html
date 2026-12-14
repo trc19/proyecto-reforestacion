@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Únete a la Reforestación</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+<div class="contenedor">
+    <header>
+        <h1>🌲 Cuidemos Nuestro Planeta: Reforestación 🌲</h1>
+        <p>Proyecto Escolar de Ciencias Naturales</p>
+    </header>
+
+    <nav>
+        <a href="index.html">Inicio</a>
+        <a href="importancia.html">¿Por qué es importante?</a>
+        <a href="pasos.html">¿Cómo plantar un árbol?</a>
+        <a href="contacto.html" class="activo">Únete / Contacto</a>
+    </nav>
+
+    <h2>¡Únete a nuestra campaña escolar!</h2>
+    <p>Este sábado vamos a plantar árboles en el parque cerca de la escuela. Llena tus datos si quieres participar:</p>
+
+    <form action="index.html">
+        <table>
+            <tr>
+                <td width="35%"><b>Tu Nombre:</b></td>
+                <td><input type="text" name="nombre" placeholder="Escribe tu nombre completo" required></td>
+            </tr>
+            <tr>
+                <td><b>Grado y Grupo:</b></td>
+                <td><input type="text" name="grupo" placeholder="Ej. 2° B"></td>
+            </tr>
+            <tr>
+                <td><b>¿Puedes llevar herramienta?</b></td>
+                <td>
+                    <input type="radio" name="herramienta" value="pala"> Pala<br>
+                    <input type="radio" name="herramienta" value="cubeta"> Cubeta<br>
+                    <input type="radio" name="herramienta" value="ninguna" checked> Ninguna, solo ganas de ayudar
+                </td>
+            </tr>
+            <tr>
+                <td><b>Comentario o duda:</b></td>
+                <td><textarea rows="3" placeholder="Escribe aquí si tienes alguna pregunta..."></textarea></td>
+            </tr>
+            <tr>
+                <td colspan="2" style="text-align: center;">
+                    <input type="submit" value="¡Quiero participar!" class="boton">
+                    <input type="reset" value="Borrar datos" class="boton-limpiar">
+                </td>
+            </tr>
+        </table>
+    </form>
+
+    <footer>
+        Hecho por: Equipo Verde - 2° Grado de Secundaria (2026)
+    </footer>
+</div>
+
+</body>
+</html>
